@@ -1,0 +1,276 @@
+        /* UNIVERSAL DESIGN */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #F4F7FB;
+            color: #334155;
+            line-height: 1.7;
+            padding: 15px;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #172B4D, #1E416D, #2563A6);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 35px 20px;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            color: #FFFFFF;
+            font-size: 32px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #DCE8F5;
+            font-size: 16px;
+        }
+
+        /* MAIN CONTAINER */
+        main {
+            max-width: 1400px;
+            margin: 25px auto;
+            padding: 0 10px;
+        }
+
+                /* NAVIGATION */
+        .navbar {
+            background: #89B06F;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .navbar a {
+            display: block;
+            padding: 16px 22px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            background: #7255a5;
+            color: #ffffff;
+        }
+
+        /* ABOUT ME SECTION */
+        .about {
+            width: 100%;
+            min-height: 180px;
+            padding: 30px;
+            margin-bottom: 30px;
+            background: #FFFFFF;
+            border: 2px solid #DCE5EF;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #172B4D;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .about a {
+            color: #2563A6;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* EXERCISES MAIN LAYOUT */
+        .exercises {
+            display: grid;
+            grid-template-columns: 30% 70%;
+            grid-gap:15px;
+            align-items: start;
+        }
+
+        /* EXERCISES TITLE - LEFT SIDE */
+        .exercise-title {
+            padding: 15px;
+        }
+
+        .exercise-title h2 {
+            color: #172B4D;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .exercise-title p {
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .exercise-title ul {
+            list-style: none;
+        }
+
+        .exercise-title li {
+            margin-bottom: 10px;
+        }
+
+        .exercise-title li a {
+            display: block;
+            color: #2563A6;
+            text-decoration: none;
+            font-size: 13px;
+            background: #FFFFFF;
+            padding: 10px;
+            border-radius: 7px;
+        }
+
+        .exercise-title li a:hover {
+            background: #2563A6;
+            color: #FFFFFF;
+        }
+
+       
+        /* EXERCISES CONTENT - RIGHT SIDE */
+        .exercise-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        /* EXERCISE CARDS */
+        .exercise-card {
+            background: #FFFFFF;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(23, 43, 77, 0.07);
+            border: 1px solid #E2E8F0;
+            min-width: 0;
+        }
+
+        .exercise-card h2 {
+            color: #172B4D;
+            font-size: 19px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #DCE5EF;
+        }
+
+        .exercise-card h3 {
+            color: #2563A6;
+            font-size: 16px;
+            margin: 15px 0 8px;
+        }
+
+        .exercise-card p {
+            color: #475569;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .exercise-card a {
+            color: #2563A6;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .exercise-card a:hover {
+            color: #172B4D;
+            text-decoration: underline;
+        }
+       
+
+        /* INFORMATION BOX */
+        .info-box {
+            background: linear-gradient(135deg, #172B4D, #2563A6);
+            padding: 18px;
+            border-radius: 10px;
+            margin: 12px 0;
+            color: #FFFFFF;
+        }
+
+        .info-box h3,
+        .info-box p {
+            color: #FFFFFF;
+        }
+
+        /* TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #FFFFFF;
+            margin: 15px 0;
+            font-size: 12px;
+        }
+
+        th {
+            background: #172B4D;
+            color: #FFFFFF;
+            padding: 10px;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #E2E8F0;
+            color: #475569;
+        }
+
+        tr:hover td {
+            background: #EDF3FA;
+        }
+
+        /* CODE */
+        code {
+            background: #E8EFF7;
+            color: #1E416D;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        /* ABBREVIATION AND TEXT */
+        mark {
+            background: #FFF0B3;
+            color: #172B4D;
+        }
+
+        /* HORIZONTAL LINE */
+        hr {
+            border: none;
+            border-top: 2px solid #DCE5EF;
+            margin: 18px 0;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #172B4D;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 22px;
+            margin-top: 35px;
+            border-radius: 10px;
+        }
+
+        footer p {
+            color: #DCE8F5;
+            font-size: 14px;
+        }
+

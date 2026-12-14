@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Florano C. Mangalito | My Portfolio</title>
+
+    <style>
+
+        /* UNIVERSAL DESIGN */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Arial, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #F4F7FB;
+            color: #334155;
+            line-height: 1.7;
+            padding: 15px;
+        }
+
+        /* HEADER */
+        header {
+            background: linear-gradient(135deg, #172B4D, #1E416D, #2563A6);
+            color: #FFFFFF;
+            text-align: center;
+            padding: 35px 20px;
+            border-radius: 10px;
+        }
+
+        header h1 {
+            color: #FFFFFF;
+            font-size: 32px;
+            letter-spacing: 2px;
+            margin-bottom: 12px;
+        }
+
+        header p {
+            color: #DCE8F5;
+            font-size: 16px;
+        }
+
+        /* MAIN CONTAINER */
+        main {
+            max-width: 1400px;
+            margin: 25px auto;
+            padding: 0 10px;
+        }
+
+                /* NAVIGATION */
+        .navbar {
+            background: #89B06F;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+        }
+
+        .navbar ul {
+            list-style: none;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+        }
+
+        .navbar a {
+            display: block;
+            padding: 16px 22px;
+            color: white;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.3s;
+        }
+
+        .navbar a:hover {
+            background: #7255a5;
+            color: #ffffff;
+        }
+
+        /* ABOUT ME SECTION */
+        .about {
+            width: 100%;
+            min-height: 180px;
+            padding: 30px;
+            margin-bottom: 30px;
+            background: #C5C5C5;
+            border: 2px solid #DCE5EF;
+            border-radius: 12px;
+            text-align: center;
+        }
+
+        .about h2 {
+            color: #172B4D;
+            font-size: 28px;
+            margin-bottom: 15px;
+        }
+
+        .about p {
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        .about a {
+            color: #2563A6;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        /* EXERCISES MAIN LAYOUT */
+        .exercises {
+            display: grid;
+            grid-template-columns: 30% 70%;
+            grid-gap:15px;
+            align-items: start;
+        }
+
+        /* EXERCISES TITLE - LEFT SIDE */
+        .exercise-title {
+            padding: 15px;
+        }
+
+        .exercise-title h2 {
+            color: #172B4D;
+            font-size: 30px;
+            margin-bottom: 15px;
+        }
+
+        .exercise-title p {
+            font-size: 14px;
+            margin-bottom: 15px;
+        }
+
+        .exercise-title ul {
+            list-style: none;
+        }
+
+        .exercise-title li {
+            margin-bottom: 10px;
+        }
+
+        .exercise-title li a {
+            display: block;
+            color: #2563A6;
+            text-decoration: none;
+            font-size: 13px;
+            background: #FFFFFF;
+            padding: 10px;
+            border-radius: 7px;
+        }
+
+        .exercise-title li a:hover {
+            background: #2563A6;
+            color: #FFFFFF;
+        }
+
+       
+        /* EXERCISES CONTENT - RIGHT SIDE */
+        .exercise-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 15px;
+        }
+
+        /* EXERCISE CARDS */
+        .exercise-card {
+            background: #FFFFFF;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 12px rgba(23, 43, 77, 0.07);
+            border: 1px solid #E2E8F0;
+            min-width: 0;
+        }
+
+        .exercise-card h2 {
+            color: #172B4D;
+            font-size: 19px;
+            margin-bottom: 12px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid #DCE5EF;
+        }
+
+        .exercise-card h3 {
+            color: #2563A6;
+            font-size: 16px;
+            margin: 15px 0 8px;
+        }
+
+        .exercise-card p {
+            color: #475569;
+            font-size: 13px;
+            margin-bottom: 12px;
+        }
+
+        .exercise-card a {
+            color: #2563A6;
+            font-weight: bold;
+            text-decoration: none;
+        }
+
+        .exercise-card a:hover {
+            color: #172B4D;
+            text-decoration: underline;
+        }
+       
+
+        /* INFORMATION BOX */
+        .info-box {
+            background: linear-gradient(135deg, #172B4D, #2563A6);
+            padding: 18px;
+            border-radius: 10px;
+            margin: 12px 0;
+            color: #FFFFFF;
+        }
+
+        .info-box h3,
+        .info-box p {
+            color: #FFFFFF;
+        }
+
+        /* TABLE */
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: #FFFFFF;
+            margin: 15px 0;
+            font-size: 12px;
+        }
+
+        th {
+            background: #172B4D;
+            color: #FFFFFF;
+            padding: 10px;
+            text-align: left;
+        }
+
+        td {
+            padding: 10px;
+            border-bottom: 1px solid #E2E8F0;
+            color: #475569;
+        }
+
+        tr:hover td {
+            background: #EDF3FA;
+        }
+
+        /* CODE */
+        code {
+            background: #E8EFF7;
+            color: #1E416D;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        /* ABBREVIATION AND TEXT */
+        mark {
+            background: #FFF0B3;
+            color: #172B4D;
+        }
+
+        /* HORIZONTAL LINE */
+        hr {
+            border: none;
+            border-top: 2px solid #DCE5EF;
+            margin: 18px 0;
+        }
+
+        /* FOOTER */
+        footer {
+            background: #172B4D;
+            color: #FFFFFF;
+            text-align: center;
+            padding: 22px;
+            margin-top: 35px;
+            border-radius: 10px;
+        }
+
+        footer p {
+            color: #DCE8F5;
+            font-size: 14px;
+        }
+
+    </style>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header>
+
+        <h1>Mangalito, Florano C.</h1>
+
+        <p>
+            Introduction — BSOA Student at Northwest Samar State University (NwSSU), Calbayog City
+        </p>
+
+    </header>
+    
+            <!-- NAVIGATION -->
+    <nav class="navbar">
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#about">About Me</a></li>
+            <li><a href="#exercises">Exercises</a></li>
+        </ul>
+    </nav>
+   
+    <!-- MAIN CONTENT -->
+    <main>
+
+        <!-- ABOUT ME SECTION -->
+        <div class="about">
+
+            <h2>About Me</h2>
+
+            <p>
+                Hello! I am Florano C. Mangalito   pursuing a Bachelor of Science in Office Administration (BSOA)
+                at Northwest Samar State University (NwSSU), Calbayog City. My coursework includes
+                office systems, administrative practices, shorthand, and web design.
+            </p>
+
+            <p>
+                My favorite website is
+                <a href="https://m.facebook.com">name sa site</a>.
+                I enjoy watching movie recaps because they provide clear,
+                concise, and engaging summaries of film storylines and hidden details.
+            </p>
+
+        </div>
+
+
+        <!-- EXERCISES SECTION -->
+        <div class="exercises">
+
+
+            <!-- LEFT SIDE: EXERCISES LIST -->
+            <div class="exercise-title">
+
+                <h2 id="exercises"><mark>Exercises list</mark></h2>
+
+                <p><b>Check out my exercises:</b></p>
+
+                <ul>
+
+                    <li>
+                        <a href="https://www.facebook.com/share/v/1KVbnnnMLY/"
+                        target="_blank"><b>Exercise 1:</b> (Video Introduction)</a>
+                    </li>
+
+                    <li>
+                        <a href="Exercise 2.html"><b>Exercise 2:</b> Research Chapter 1</a>
+                    </li>
+
+                    <li>
+                        <a href="Exercise 3.html"><b>Exercise 3: </b>Formatted Text</a>
+                    </li>
+
+                    <li>
+                        <a href="Exercise 4.html"><b>Exercise 4:</b>Music and Video Feature</a>
+                    </li>
+
+                    <li>
+                        <a href="Exercise 5.html"><b>Exercise 5 </b></5:b> Daily Personal Schedule</a>
+                    </li>
+
+                    <li>
+                        <a href="Exercise 6.html"><b>Exercise 6:</b> Educational Form</a>
+                    </li>
+
+                    <li>
+                        <a href="Exercise 7.html"><b>Exercise 7:</b>My Journey as a College Student</a>
+                    </li>
+
+                    <li>
+                        <a href="Exercise 8.html"><b>Exercise 8: </b>CSS Color Exercise</a>
+                    </li>
+
+                </ul>
+
+            </div>
+
+
+            <!-- RIGHT SIDE: EXERCISES SECTION-->
+            <div class="exercises-grid">
+
+            <div class="exercise tittle"><h2>Class Exercises from 1-8</h2></div>
+            
+                <!-- EXERCISE 1 -->
+                <div class="exercise-card">
+
+                    <h2>Exercise 1: Video Exercise</h2>
+
+                    <p>
+                        This exercise features my video Introduction submission shared on Facebook.
+                        You can view it directly here:
+                    
+                                                <a href="https://www.facebook.com/share/v/1KVbnnnMLY/"
+                        target="_blank">Exercise 1 Video Introduction on Facebook</a>.
+                    </p>
+
+                </div>
+
+
+                <!-- EXERCISE 2 -->
+                <div class="exercise-card">
+
+                    <h2>Exercise 2: PREPERENTIAL QUALITIES OF BUTTER CAKE USING BITTER GOURD EXTRACT</h2>
+
+                    <h3>Chapter 1: The Problem and Its Settings</h3>
+
+                    <h3>Introduction</h3>
+
+                    <p>
+                     The current trends in food consumption nowadays have shifted to eat products due to the
+                        race of time. Workers mostly housewives prefer product already cooked to save time and
+                        effort. The common dessert and snack items served are those made of expensive
+                        ingredients such as salads, custard, mango floats, ice creams and cakes (Baldomaro,
+                                    1996).
+
+                        </p>
+                        
+
+
+                </div>
+
+
+                <!-- EXERCISE 3 -->
+                <div class="exercise-card">
+
+                    <h2>Exercise 3: Formatted Text</h2>
+
+                    <p>
+                        In this formatting exercise, I practiced text-level HTML elements such as
+                        <code>&lt;mark&gt;</code>, <code>&lt;ins&gt;</code>, <code>&lt;del&gt;</code>,
+                        <code>&lt;sup&gt;</code>, <code>&lt;sub&gt;</code>, and
+                        <code>&lt;abbr&gt;</code> on the
+                        <abbr title="Occupational Safety and Health">OSH</abbr>
+                        chapter text, highlighting revisions like
+                        <del>Labor</del> <ins>Xabor</ins> and
+                        <mark>CHAPTER 1</mark>.
+                    </p>
+
+                </div>
+
+
+                <!-- EXERCISE 4 -->
+                <div class="exercise-card">
+
+                    <h2>Exercise 4: Music and Vedio Feature — Die with a smile</h2>
+
+                    <p>
+                        As part of my multimedia exercises, I explored audio and video
+                        <b>Die With a smile</b> song
+                        <i>Die with a smile</i>.
+                    </p>
+
+                </div>
+
+
+                <!-- EXERCISE 5 -->
+                <div class="exercise-card">
+
+                    <h2 id="schedule">Exercise 5: Daily Personal Schedule</h2>
+
+                    <div class="info-box">
+
+                        <h3>My Personal activities</h3>
+
+                        <p>
+                            This excercise show my daily personal activities from morning to evening.
+                        </p>
+
+                    </div>
+
+                    <h3>Sample Daily Time Block</h3>
+
+                    <table>
+
+                        <tr>
+                            <th>Time</th>
+                            <th>Activity</th>
+                        </tr>
+
+                        <tr>
+                            <td>6:00 AM - 7:30 AM</td>
+                            <td>preparing for school</td>
+                        </tr>
+
+                        <tr>
+                            <td>7:30 AM - 12:00 AM</td>
+                            <td>Office Administration Class</td>
+                        </tr>
+
+                        <tr>
+                            <td>1:00 PM - 8:30 PM</td>
+                            <td>Supervisory Management/ Web Design / Accounting 2</td>
+                        </tr>
+
+                    </table>
+
+                </div>
+
+
+                <!-- EXERCISE 6 -->
+                <div class="exercise-card">
+
+                    <h2>Exercise 6: Form for Grantees</h2>
+
+                    <p>
+                        This Form is one of the important for grantees 
+                    </p>
+
+                </div>
+
+
+                <!-- EXERCISE 7 -->
+                <div class="exercise-card">
+
+                    <h2 id="journey">Exercise 7: My Journey as a College Student</h2>
+
+                    <p>
+                        Since I am still a beginner, I am slowly learning how colors can make a website look nicer and more interesting. With CSS, I can change the background, text, headings, links, and borders. Sometimes, the codes are a little confusing, but I keep trying and learning from my mistakes.
+                        <em>Learn with Sir Pats TV</em>.
+                    </p>
+
+                </div>
+
+
+                <!-- EXERCISE 8 -->
+                <div class="exercise-card">
+
+                    <h2>Exercise 8: CSS Color Exercise</h2>
+
+                    <p>
+                        This page demonstrates CSS styling using HEX (<code>#e9ecf0</code>,
+                        <code>#4a2c50</code>), RGB (<code>rgb(40, 116, 166)</code>), and
+                        RGBA (<code>rgba(111, 0, 139, 0.904)</code>) color values along with
+                        styled headings, links, lists, boxes, and tables.
+                    </p>
+
+                </div>
+
+
+            </div>
+
+        </div>
+
+    </main>
+
+
+    <!-- FOOTER -->
+    <footer>
+
+        <p>
+            &copy; 2026 Florano C. Mangalito — Web Development Portfolio
+        </p>
+
+    </footer>
+
+</body>
+</html>
